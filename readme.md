@@ -1,12 +1,38 @@
-<a target="_blank" href="https://user-images.githubusercontent.com/10379601/29446482-04f7036a-841f-11e7-9872-91d1fc2ea683.png"><img src="https://user-images.githubusercontent.com/10379601/29446482-04f7036a-841f-11e7-9872-91d1fc2ea683.png" height="200" align="right" style="max-width:100%;"></a>
+# Form Manipulation com Puppeteer
 
-## How to run the puppteer:
-- run the command in your terminal `node teste.js`.
-After running this command you will take a print to a web site.
+Preenche formulários, tira screenshots, salva páginas em PDF e faz scraping.
 
+## Instalação
 
-- to user the form manipulation run `node manipulateForm.js [urlToManipulate]`
+Requer Node.js 22.12 ou superior.
 
+```sh
+npm install
+cp client.example.json client.json   # edite com os dados reais
+```
 
-## Ways to debug the puppteer:
-https://github.com/GoogleChrome/puppeteer#debugging-tips
+`client.json` fica fora do git por conter dados pessoais.
+
+## Uso
+
+```sh
+npm start -- screenshot https://example.com   # output/screenshot.png
+npm start -- form sincre                      # preenche e salva output/sincre.pdf
+npm start -- form sinarm                      # salva output/page_sinarm.pdf
+npm start -- books                            # lista livros de books.toscrape.com
+npm start -- books --first                    # só o primeiro livro
+```
+
+Use `--headed` para ver a janela do navegador.
+
+Os seletores em `src/forms/` dependem do HTML atual dos sites: se um site mudar, ajuste-os ali.
+
+## Testes
+
+```sh
+npm test
+```
+
+## Depuração
+
+https://pptr.dev/guides/debugging

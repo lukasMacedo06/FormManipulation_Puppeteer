@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<input id="nomeAtual"><input id="nomeAnterior">
+<select id="ufLocalOrgao"><option value="">-</option><option value="BA">BA</option></select>
+<select id="orgao"></select>
+<input id="nomePai"><input type="checkbox" id="mae_nao_declarado">
+<script>
+  document.querySelector('#ufLocalOrgao').addEventListener('change', () => {
+    setTimeout(() => document.querySelector('#orgao').add(new Option('DPF/EXEMPLO', '42')), 300);
+  });
+</script>

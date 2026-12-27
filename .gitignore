@@ -1,6 +1,9 @@
 node_modules
-print/*
+output/
+print/
+pdf/
 build
+client.json
 npm-debug.log
 .env
 .DS_Store
