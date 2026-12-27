@@ -1,5 +1,5 @@
 module.exports = {
-    url: 'https://servicos.dpf.gov.br/sincreWeb/',
+    url: 'https://servicos.pf.gov.br/sincreWeb/',
     fields: [
         { type: 'text', selector: '#nomeAtual', key: 'nome' },
         { type: 'text', selector: '#nomeAnterior', key: 'nome' },
